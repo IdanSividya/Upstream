@@ -1,0 +1,7 @@
+services:
+  city_road_rally:
+    build: .
+    container_name: city_road_rally-app
+    volumes:
+      - .:/app
+    command: python main.py
